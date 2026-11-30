@@ -554,7 +554,8 @@
     ],
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-11-29"
   },
   {
    "orden": 39,
@@ -685,6 +686,42 @@
     ],
     "max_usd": 300,
     "count": 10
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 48,
+   "slug": "carnaval-2027-disfraces-y-playa",
+   "titulo": "Carnaval 2027: disfraces, cavas y artículos de playa",
+   "tipo": "compra",
+   "productos": {
+    "include": [
+     "disfraz",
+     "playa",
+     "cava",
+     "toalla",
+     "inflable",
+     "sombrilla",
+     "lentes de sol"
+    ],
+    "max_usd": 60,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 49,
+   "slug": "san-valentin-regalos-para-pareja",
+   "titulo": "Regalos de San Valentín para tu pareja traídos de Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Belleza",
+     "Relojes",
+     "Tecnología"
+    ],
+    "max_usd": 60,
+    "count": 12
    },
    "estado": "pending"
   }
