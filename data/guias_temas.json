@@ -581,7 +581,8 @@
    "titulo": "Cómo enviar un regalo a tu familia en Venezuela si vives fuera",
    "tipo": "confianza",
    "productos": null,
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-01"
   },
   {
    "orden": 41,
@@ -724,6 +725,48 @@
     "max_usd": 60,
     "count": 12
    },
+   "estado": "pending"
+  },
+  {
+   "slug": "kit-para-recien-nacido",
+   "titulo": "Kit para recién nacido: lo que necesitas antes de que llegue el bebé",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Bebés"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "orden": 50,
+   "estado": "pending"
+  },
+  {
+   "slug": "semana-santa-2027-playa-y-viaje",
+   "titulo": "Semana Santa 2027: lo que necesitas para la playa y el viaje",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Deportes",
+     "Bolsos y accesorios",
+     "Hogar"
+    ],
+    "include": [
+     "playa",
+     "piscina",
+     "viaje",
+     "maleta",
+     "termo",
+     "cava",
+     "toalla",
+     "sombrilla",
+     "bronceador",
+     "protector"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "orden": 51,
    "estado": "pending"
   }
  ]
