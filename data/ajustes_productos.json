@@ -1,1 +1,312 @@
-[]
+[
+  {
+    "id": "8bb7c9e407",
+    "precio_usd": 91.99,
+    "precio_antes_usd": 101.72,
+    "ref": "Audífonos Samsung Galaxy Buds Core Inalámbricos Negro (Tecnología)"
+  },
+  {
+    "id": "3e57af9123",
+    "precio_usd": 496.99,
+    "precio_antes_usd": 526.28,
+    "ref": "Celular SAMSUNG Galaxy A27 5G 256 GB 8 GB RAM Rosa Claro (Celulares)"
+  },
+  {
+    "id": "693a69c017",
+    "precio_usd": 755.99,
+    "precio_antes_usd": 1227.72,
+    "ref": "Celular Motorola Edge 70 Fusion 5G, RAM 8 GB, 256 GB, azul (Celulares)"
+  },
+  {
+    "id": "c3e775b957",
+    "precio_usd": 443.99,
+    "precio_antes_usd": 806.98,
+    "ref": "Tablet SAMSUNG GALAXY Tab S10 Lite 10.9 pulgadas Wifi RAM 6 GB 128 GB Gris (Tablets)"
+  },
+  {
+    "id": "67aeaae55d",
+    "precio_usd": 69.99,
+    "precio_antes_usd": 119.26,
+    "ref": "Audífonos in ear con Bluetooth Sony WF-C510, negros (Tecnología)"
+  },
+  {
+    "id": "7ad1f533d4",
+    "precio_usd": 31.99,
+    "precio_antes_usd": 42.07,
+    "ref": "Juego De Cubiertos Set De 24 Piezas Acero Inoxidable Plateado (Hogar)"
+  },
+  {
+    "id": "2764e53438",
+    "precio_usd": 16.99,
+    "ref": "Cargador Original Apple Usb C 20W Carga Rapida Para Iphone (Tecnología)"
+  },
+  {
+    "id": "54a3837486",
+    "precio_usd": 38.99,
+    "ref": "Power Bank 10000Mah 22.5W Lite Xiaomi Power Bank 10000Mah 22.5W Lite (Tecnología)"
+  },
+  {
+    "id": "a8c4499537",
+    "precio_usd": 41.99,
+    "precio_antes_usd": 46.51,
+    "ref": "Cetaphil Limpiador Facial Diario Para Piel Grasa X 473 Ml (Belleza)"
+  },
+  {
+    "id": "7d6849195c",
+    "precio_usd": 25.99,
+    "precio_antes_usd": 35.05,
+    "ref": "Cargador Original Samsung Tipo C 45W Carga Super Rapida + Cable Tipo C A Tipo C (Tecnología)"
+  },
+  {
+    "id": "320f2a9c16",
+    "precio_usd": 16.99,
+    "precio_antes_usd": 31.54,
+    "ref": "Cable Original Apple Usb Tipo C A Conector Lightning 2 Metros (Tecnología)"
+  },
+  {
+    "id": "c3a0a2869b",
+    "precio_usd": 36.99,
+    "precio_antes_usd": 39.95,
+    "ref": "Revitalift Acido Hialuronico Serum Contorno De Ojos X 20 Ml (Belleza)"
+  },
+  {
+    "id": "da3582948b",
+    "precio_usd": 28.99,
+    "ref": "Audifonos Bluetooth Redmi Buds 6 Play Rosado (Tecnología)"
+  },
+  {
+    "id": "d7813f26d7",
+    "precio_usd": 73.99,
+    "precio_antes_usd": 280.67,
+    "ref": "Audifonos Samsung Galaxy Buds 3 Fe Inalámbricos Negro (Tecnología)"
+  },
+  {
+    "id": "4a8b0a4492",
+    "precio_usd": 40.99,
+    "precio_antes_usd": 84.21,
+    "ref": "Tp Link Cámara De Seguridad Wifi Tp-link Tapo Tc70 Full Hd Con Movimiento Panorámico/inclinado Blanco (Tecnología)"
+  },
+  {
+    "id": "56ce6aa664",
+    "precio_usd": 68.99,
+    "precio_antes_usd": 70.18,
+    "ref": "Tp Link Router Tp-link Ax1500 Archer Ax12 Gigabit Wifi 6 Dual Band (Tecnología)"
+  },
+  {
+    "id": "b8f899834e",
+    "oculto": true,
+    "ref": "LABIAL VOGUE COLORISIMO LARGA DURACION VINO CHIC (Maquillaje)"
+  },
+  {
+    "id": "b211e4f416",
+    "oculto": true,
+    "ref": "Juego de Mesa Señales Cruzadas MATTEL JUEGOS (Juguetes)"
+  },
+  {
+    "id": "aeb422b95d",
+    "precio_usd": 29.99,
+    "precio_antes_usd": 35.05,
+    "ref": "Hervidor De Huevos Eléctrico Kalley K Hhn Automático 7 Huevos (Electrodomésticos)"
+  },
+  {
+    "id": "3ff2a6ac78",
+    "precio_usd": 38.99,
+    "precio_antes_usd": 63.12,
+    "ref": "Xiaomi Router Mi Router 4A Blanco (Tecnología)"
+  },
+  {
+    "id": "0a764646c2",
+    "precio_usd": 32.99,
+    "ref": "Set de carros Hot Wheels Formula 1 2025 x 5 unidades (Juguetes)"
+  },
+  {
+    "id": "232c96e8ec",
+    "precio_usd": 45.99,
+    "precio_antes_usd": 52.6,
+    "ref": "Sanduchera Compacta Oster (Electrodomésticos)"
+  },
+  {
+    "id": "1427a83cba",
+    "precio_usd": 73.99,
+    "precio_antes_usd": 129.79,
+    "ref": "Audífonos Bluetooth JBLWBUDS2BLK (Tecnología)"
+  },
+  {
+    "id": "7089fafa0b",
+    "precio_usd": 69.99,
+    "precio_antes_usd": 70.14,
+    "ref": "Power Bank Magnetic 5000mAh XIAOMI Magnetic Power Bank 5000mAh (Tecnología)"
+  },
+  {
+    "id": "7b463f707b",
+    "precio_usd": 47.99,
+    "precio_antes_usd": 69.82,
+    "ref": "Logitech Mk235 Combo Teclado + Mouse 1 Año De Garantia (Tecnología)"
+  },
+  {
+    "id": "384069689f",
+    "precio_usd": 73.99,
+    "precio_antes_usd": 105.23,
+    "ref": "GAMA Cortapelo GC910 Profesional 4 piezas (Belleza)"
+  },
+  {
+    "id": "c422575eec",
+    "precio_usd": 73.99,
+    "precio_antes_usd": 94.7,
+    "ref": "GAMA Cepillo secador de cabello Avocado Power 1300W, secador de pelo con aceite de aguacate y 3 temperaturas (Belleza)"
+  },
+  {
+    "id": "2cde1124d9",
+    "precio_usd": 54.99,
+    "precio_antes_usd": 70.14,
+    "ref": "Stanley Set De Destornilladores De 50 Piezas (Herramientas)"
+  },
+  {
+    "id": "b92b8ff962",
+    "precio_usd": 36.99,
+    "ref": "Alicate Punta Larga 6 En 1 Multiusos 8'' Truper Expert (Herramientas)"
+  },
+  {
+    "id": "279798d2e2",
+    "precio_usd": 483.99,
+    "precio_antes_usd": 1614.0,
+    "ref": "Celular iPhone 13 Azul Medianoche 128 GB Reacondicionado (Celulares)"
+  },
+  {
+    "id": "9995162655",
+    "precio_usd": 45.99,
+    "precio_antes_usd": 59.61,
+    "ref": "Mouse Gamer Logitech G203 Lightsync Rgb, 6 Botones / 8000Dpi (Tecnología)"
+  },
+  {
+    "id": "d5f895b2d2",
+    "precio_usd": 78.99,
+    "precio_antes_usd": 112.25,
+    "ref": "GAMA Cortapelo Clipper Se Gbs Absolute Smooth (Belleza)"
+  },
+  {
+    "id": "610025fe82",
+    "precio_usd": 43.99,
+    "precio_antes_usd": 56.11,
+    "ref": "GAMA Afeitadora Inalámbrica Recargable MEN EGGO (Belleza)"
+  },
+  {
+    "id": "1e8c629220",
+    "precio_usd": 135.99,
+    "precio_antes_usd": 210.49,
+    "ref": "Holstein Freidora de Aire 9 Litros Doble Canasta (Electrodomésticos)"
+  },
+  {
+    "id": "a56da98038",
+    "precio_usd": 390.99,
+    "precio_antes_usd": 1403.47,
+    "ref": "Celular Reacondicionado iPhone 12 Negro 64 (Celulares)"
+  },
+  {
+    "id": "d34b9e6832",
+    "precio_usd": 84.99,
+    "precio_antes_usd": 122.77,
+    "ref": "GAMA Rizador del Pelo Keration Cerámica 220 °C (Belleza)"
+  },
+  {
+    "id": "526854fed5",
+    "precio_usd": 113.99,
+    "precio_antes_usd": 140.32,
+    "ref": "Lanzador Warp Speed NERF (Juguetes)"
+  },
+  {
+    "id": "343fc71f45",
+    "precio_usd": 69.99,
+    "precio_antes_usd": 168.39,
+    "ref": "Moschino Perfume Mujer Pink Fresh 100 ml Eau de Toilette (Belleza)"
+  },
+  {
+    "id": "9f2887cbea",
+    "precio_usd": 100.99,
+    "precio_antes_usd": 231.54,
+    "ref": "Kidshop Muñeca Bebé Realista De 55 cm Muñeco De Bebé GGG-22 Jirafa (Juguetes)"
+  },
+  {
+    "id": "97c016a699",
+    "precio_usd": 69.99,
+    "precio_antes_usd": 98.21,
+    "ref": "GAMA Cortapelo Clipper Se Gbs Absolute Zero (Belleza)"
+  },
+  {
+    "id": "ed8f2da508",
+    "precio_usd": 271.99,
+    "precio_antes_usd": 596.46,
+    "ref": "Parlante JBL Charge 5 de 40W RMS con Bluetooth, negro (Tecnología)"
+  },
+  {
+    "id": "a1a7abe99b",
+    "precio_usd": 65.99,
+    "precio_antes_usd": 192.95,
+    "ref": "JVC Barra de Sonido TH-KY526B (TV y video)"
+  },
+  {
+    "id": "b453bebf39",
+    "precio_usd": 117.99,
+    "precio_antes_usd": 561.37,
+    "ref": "Celular Reacondicionado Samsung Galaxy A22 5G 128Gb Negro (Celulares)"
+  },
+  {
+    "id": "c13d76ad86",
+    "precio_usd": 91.99,
+    "precio_antes_usd": 245.58,
+    "ref": "JBL Parlante Grip Bueltooth (Tecnología)"
+  },
+  {
+    "id": "ab648221af",
+    "precio_usd": 1328.99,
+    "ref": "Celular MOTOROLA Edge 50 5G 256 GB 12 GB RAM Verde + Moto Buds (Celulares)"
+  },
+  {
+    "id": "3ff94a9424",
+    "precio_usd": 43.99,
+    "precio_antes_usd": 125.93,
+    "ref": "Plancha A Vapor Oster Antiadherente Gcstbs5001 Niebla Azul (Electrodomésticos)"
+  },
+  {
+    "id": "6c914aec6d",
+    "precio_usd": 109.99,
+    "precio_antes_usd": 280.67,
+    "ref": "Barra de sonido LG S20A 50 W 2.0 Canales Bluetooth Negro (TV y video)"
+  },
+  {
+    "id": "5835ffe5d7",
+    "precio_usd": 227.99,
+    "precio_antes_usd": 526.28,
+    "ref": "Celular Oppo A58 256Gb 6Gb Verde (Celulares)"
+  },
+  {
+    "id": "2c06b4ead4",
+    "precio_usd": 95.99,
+    "precio_antes_usd": 175.4,
+    "ref": "AudÍfonos tipo diadema blancos JBL Tune 770 NC (Tecnología)"
+  },
+  {
+    "id": "c9bd67fb62",
+    "precio_usd": 47.99,
+    "precio_antes_usd": 171.19,
+    "ref": "Exprimidor Cítricos Oster Fpstju407b Negro (Electrodomésticos)"
+  },
+  {
+    "id": "3e15412950",
+    "precio_usd": 33.99,
+    "precio_antes_usd": 136.77,
+    "ref": "Plancha Ropa Vapor Oster Ultraliviana 1000 Watts Automática (Electrodomésticos)"
+  },
+  {
+    "id": "8e4ecc1ace",
+    "precio_usd": 78.99,
+    "precio_antes_usd": 175.4,
+    "ref": "Michael Kors Perfume Mujer Gorgeous 100 ml Eau de parfum (Belleza)"
+  },
+  {
+    "id": "d016423132",
+    "precio_usd": 183.99,
+    "precio_antes_usd": 491.19,
+    "ref": "iPad Sexta Generacion Wifi Gris espacial 32GB Reacondicionado (Tablets)"
+  }
+]

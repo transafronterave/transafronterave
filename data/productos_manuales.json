@@ -1,1 +1,327 @@
-[]
+[
+  {
+    "activo": true,
+    "codigo": "8a1985c1ff",
+    "nombre": "Serum Eucerin Hyaluron-Filler Elasticity Antiedad 30ml",
+    "categoria": "Belleza",
+    "precio_usd": 107.99,
+    "imagen": "img/subidas/ml-8a1985c1ff.jpg",
+    "peso_kg": 0.1
+  },
+  {
+    "activo": false,
+    "codigo": "63d9e435b5",
+    "nombre": "LEGO Lionel Messi Leyenda del Fútbol 958 Piezas Set Armable",
+    "categoria": "Juguetes",
+    "precio_usd": 236.99,
+    "imagen": "img/subidas/ml-63d9e435b5.jpg",
+    "peso_kg": 0.6
+  },
+  {
+    "activo": true,
+    "codigo": "e6fd9fcafb",
+    "nombre": "Hot Wheels Set 8 Carros Edición 80 Aniversario Colección",
+    "categoria": "Juguetes",
+    "precio_usd": 50.99,
+    "imagen": "img/subidas/ml-e6fd9fcafb.jpg",
+    "peso_kg": 0.8,
+    "precio_antes_usd": 84.18
+  },
+  {
+    "activo": true,
+    "codigo": "18fe902563",
+    "nombre": "Pestañina Essence Lash Princess False Lash Waterproof 12 ml",
+    "categoria": "Maquillaje",
+    "precio_usd": 16.99,
+    "imagen": "img/subidas/ml-18fe902563.jpg",
+    "peso_kg": 0.05
+  },
+  {
+    "activo": true,
+    "codigo": "9770f05fac",
+    "nombre": "Audífonos Sony WH-CH520 Bluetooth Diadema 50h Batería Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 73.99,
+    "imagen": "img/subidas/ml-9770f05fac.jpg",
+    "peso_kg": 0.25,
+    "precio_antes_usd": 133.3
+  },
+  {
+    "activo": true,
+    "codigo": "2eb5a25152",
+    "nombre": "Base Maquillaje Maybelline Fit Me Fresh Tint SPF 50 Tono 5.6",
+    "categoria": "Maquillaje",
+    "precio_usd": 29.99,
+    "imagen": "img/subidas/ml-2eb5a25152.jpg",
+    "peso_kg": 0.1
+  },
+  {
+    "activo": true,
+    "codigo": "a43fdcb3bc",
+    "nombre": "Power Bank Anker Zolo 10000mAh 30W Cable USB-C Blanco",
+    "categoria": "Tecnología",
+    "precio_usd": 47.99,
+    "imagen": "img/subidas/ml-a43fdcb3bc.jpg",
+    "peso_kg": 0.35
+  },
+  {
+    "activo": true,
+    "codigo": "17c5258f0a",
+    "nombre": "Cargador Anker Nano 45W USB-C GaN Carga Rápida Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 45.99,
+    "imagen": "img/subidas/ml-17c5258f0a.jpg",
+    "peso_kg": 0.2
+  },
+  {
+    "activo": true,
+    "codigo": "27ec027845",
+    "nombre": "Reloj Inteligente Xiaomi Redmi Watch 6 Active Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 87.99,
+    "imagen": "img/subidas/ml-27ec027845.jpg",
+    "peso_kg": 0.2,
+    "precio_antes_usd": 175.44
+  },
+  {
+    "activo": true,
+    "codigo": "75cda013e2",
+    "nombre": "Depiladora Eléctrica Gama Oasis Look Recargable",
+    "categoria": "Belleza",
+    "precio_usd": 95.99,
+    "imagen": "img/subidas/ml-75cda013e2.jpg",
+    "peso_kg": 0.4
+  },
+  {
+    "activo": true,
+    "codigo": "af46631047",
+    "nombre": "Polvo Compacto Maybelline Fit Me Matte Natural Buff 12g",
+    "categoria": "Maquillaje",
+    "precio_usd": 19.99,
+    "imagen": "img/subidas/ml-af46631047.jpg",
+    "peso_kg": 0.08
+  },
+  {
+    "activo": true,
+    "codigo": "a929a83999",
+    "nombre": "Base En Polvo Vogue Resist Tono Natural 9g",
+    "categoria": "Maquillaje",
+    "precio_usd": 16.99,
+    "imagen": "img/subidas/ml-a929a83999.jpg",
+    "peso_kg": 0.08
+  },
+  {
+    "activo": true,
+    "codigo": "8d7d28b1ad",
+    "nombre": "Lego Cristiano Ronaldo Leyenda Del Fútbol 43016 854 Pzs",
+    "categoria": "Juguetes",
+    "precio_usd": 253.99,
+    "imagen": "img/subidas/ml-8d7d28b1ad.jpg",
+    "peso_kg": 0.6
+  },
+  {
+    "activo": true,
+    "codigo": "017805b652",
+    "nombre": "Play-Doh Masa Moldeable Tipo Nube Rosa Lata 3 Oz",
+    "categoria": "Juguetes",
+    "precio_usd": 15.99,
+    "imagen": "img/subidas/ml-017805b652.jpg",
+    "peso_kg": 0.8
+  },
+  {
+    "activo": true,
+    "codigo": "fb000b243a",
+    "nombre": "Reloj Casio MW-240-1EV Análogo Para Hombre Negro",
+    "categoria": "Relojes",
+    "precio_usd": 48.99,
+    "imagen": "img/subidas/ml-fb000b243a.jpg",
+    "peso_kg": 0.3,
+    "precio_antes_usd": 52.6
+  },
+  {
+    "activo": true,
+    "codigo": "02bb1f1336",
+    "nombre": "Lanzador Nerf Junior Wild Sharkfire",
+    "categoria": "Juguetes",
+    "precio_usd": 29.99,
+    "imagen": "img/subidas/ml-02bb1f1336.jpg",
+    "peso_kg": 0.8,
+    "precio_antes_usd": 35.05
+  },
+  {
+    "activo": true,
+    "codigo": "7b2b913d9e",
+    "nombre": "Set De Joyería Barbie Crea Y Diseña Tus Propias Joyas",
+    "categoria": "Juguetes",
+    "precio_usd": 25.99,
+    "imagen": "img/subidas/ml-7b2b913d9e.jpg",
+    "peso_kg": 0.8,
+    "precio_antes_usd": 28.04
+  },
+  {
+    "activo": true,
+    "codigo": "a7badd8943",
+    "nombre": "Batidora De Mano Black+Decker 5 Velocidades 175W Negra",
+    "categoria": "Electrodomésticos",
+    "precio_usd": 62.99,
+    "imagen": "img/subidas/ml-a7badd8943.jpg",
+    "peso_kg": 1.5
+  },
+  {
+    "activo": true,
+    "codigo": "0142cbe6f0",
+    "nombre": "Juego De Cartas UNO Clásico Mattel",
+    "categoria": "Juguetes",
+    "precio_usd": 16.99,
+    "imagen": "img/subidas/ml-0142cbe6f0.jpg",
+    "peso_kg": 0.8
+  },
+  {
+    "activo": true,
+    "codigo": "df07a9588e",
+    "nombre": "Muñeca Barbie Dream Besties Renee De Playa",
+    "categoria": "Juguetes",
+    "precio_usd": 27.99,
+    "imagen": "img/subidas/ml-df07a9588e.jpg",
+    "peso_kg": 0.6,
+    "precio_antes_usd": 38.56
+  },
+  {
+    "activo": true,
+    "codigo": "1054dd7d98",
+    "nombre": "Audífonos JBL Tune 110 Con Cable Y Micrófono Blanco",
+    "categoria": "Tecnología",
+    "precio_usd": 21.99,
+    "imagen": "img/subidas/ml-1054dd7d98.jpg",
+    "peso_kg": 0.25,
+    "precio_antes_usd": 26.28
+  },
+  {
+    "activo": true,
+    "codigo": "4c4040ffac",
+    "nombre": "Cargador De Pared Motorola 33W Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 51.99,
+    "imagen": "img/subidas/ml-4c4040ffac.jpg",
+    "peso_kg": 0.2
+  },
+  {
+    "activo": true,
+    "codigo": "92dc8cdf1c",
+    "nombre": "Xiaomi Smart Band 11 Active Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 62.99,
+    "imagen": "img/subidas/ml-92dc8cdf1c.jpg",
+    "peso_kg": 0.2,
+    "precio_antes_usd": 87.37
+  },
+  {
+    "activo": true,
+    "codigo": "c752366a7e",
+    "nombre": "Xiaomi Smart Band 9 Active Rosa",
+    "categoria": "Tecnología",
+    "precio_usd": 51.99,
+    "imagen": "img/subidas/ml-c752366a7e.jpg",
+    "peso_kg": 0.2,
+    "precio_antes_usd": 70.17
+  },
+  {
+    "activo": true,
+    "codigo": "f398f17195",
+    "nombre": "Mouse Inalámbrico HP Bluetooth 5.1 Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 33.99,
+    "imagen": "img/subidas/ml-f398f17195.jpg",
+    "peso_kg": 0.2,
+    "precio_antes_usd": 43.82
+  },
+  {
+    "activo": true,
+    "codigo": "62b730d37a",
+    "nombre": "Plancha De Vapor Oster GCSTBS3803 1000W Verde",
+    "categoria": "Electrodomésticos",
+    "precio_usd": 36.99,
+    "imagen": "img/subidas/ml-62b730d37a.jpg",
+    "peso_kg": 1.2
+  },
+  {
+    "activo": true,
+    "codigo": "00d271ac8b",
+    "nombre": "Pista de Carros con Lanzador Kidshop Loops Acrobacias Niños",
+    "categoria": "Juguetes",
+    "precio_usd": 37.99,
+    "imagen": "img/subidas/ml-00d271ac8b.jpg",
+    "peso_kg": 0.8,
+    "precio_antes_usd": 175.44
+  },
+  {
+    "activo": true,
+    "codigo": "3c6cdc79f1",
+    "nombre": "52 Bits Mini Proyector Led Hy-320 5000lm Android 11 4k Soporte Color Negro",
+    "categoria": "TV y video",
+    "precio_usd": 111.99,
+    "imagen": "img/subidas/ml-3c6cdc79f1.jpg",
+    "peso_kg": 3,
+    "precio_antes_usd": 417.51
+  },
+  {
+    "activo": true,
+    "codigo": "8521967e1d",
+    "nombre": "Cortapelo Cortabarba GAMA GT905 Profesional Inalámbrico",
+    "categoria": "Belleza",
+    "precio_usd": 65.99,
+    "imagen": "img/subidas/ml-8521967e1d.jpg",
+    "peso_kg": 0.4,
+    "precio_antes_usd": 91.19
+  },
+  {
+    "activo": true,
+    "codigo": "1e8e6dc830",
+    "nombre": "Huawei Watch Fit4 Pro Smartwatch GPS AMOLED Original",
+    "categoria": "Tecnología",
+    "precio_usd": 271.99,
+    "imagen": "img/subidas/ml-1e8e6dc830.jpg",
+    "peso_kg": 0.2,
+    "precio_antes_usd": 596.46
+  },
+  {
+    "activo": true,
+    "codigo": "134faea9b8",
+    "nombre": "Audífonos JBL Live 670NC Bluetooth Cancelación de Ruido",
+    "categoria": "Tecnología",
+    "precio_usd": 183.99,
+    "imagen": "img/subidas/ml-134faea9b8.jpg",
+    "peso_kg": 0.25,
+    "precio_antes_usd": 315.75
+  },
+  {
+    "activo": true,
+    "codigo": "50befe63b0",
+    "nombre": "Apple iPhone 14 128GB Púrpura Reacondicionado Liberado",
+    "categoria": "Celulares",
+    "precio_usd": 602.99,
+    "imagen": "img/subidas/ml-50befe63b0.jpg",
+    "peso_kg": 0.4,
+    "precio_antes_usd": 2105.23
+  },
+  {
+    "activo": true,
+    "codigo": "1823cc3af1",
+    "nombre": "Barra de Sonido Samsung HW-B400F Bluetooth 2.0 Canales 40W",
+    "categoria": "TV y video",
+    "precio_usd": 95.99,
+    "imagen": "img/subidas/ml-1823cc3af1.jpg",
+    "peso_kg": 3,
+    "precio_antes_usd": 245.58
+  },
+  {
+    "activo": true,
+    "codigo": "5a0e3ee27a",
+    "nombre": "Licuadora Procesador Hamilton Beach 700W 2 en 1 Jarra Vidrio",
+    "categoria": "Electrodomésticos",
+    "precio_usd": 126.99,
+    "imagen": "img/subidas/ml-5a0e3ee27a.jpg",
+    "peso_kg": 2.5,
+    "precio_antes_usd": 263.12
+  }
+]
