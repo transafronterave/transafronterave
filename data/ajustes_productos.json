@@ -308,5 +308,29 @@
     "precio_usd": 183.99,
     "precio_antes_usd": 491.19,
     "ref": "iPad Sexta Generacion Wifi Gris espacial 32GB Reacondicionado (Tablets)"
+  },
+  {
+    "id": "d8cbaf9012",
+    "precio_usd": 176.99,
+    "precio_antes_usd": 350.84,
+    "ref": "Hamilton Beach Procesador de Alimentos Profesional 1.8 Litros (Electrodomésticos)"
+  },
+  {
+    "id": "41dacceac6",
+    "precio_usd": 74.99,
+    "precio_antes_usd": 140.32,
+    "ref": "Xiaomi Mi 5-blade Afeitadora 5-hojas Recargable USB-C IPX7 (Belleza)"
+  },
+  {
+    "id": "0a28519907",
+    "precio_usd": 47.99,
+    "precio_antes_usd": 91.19,
+    "ref": "GAMA Afeitadora Shaver Barber Style (Belleza)"
+  },
+  {
+    "id": "8d87c1ad24",
+    "precio_usd": 52.99,
+    "precio_antes_usd": 105.23,
+    "ref": "Redbull Audífonos de diadema bluetooth Oracle Red Bull Racing RB-HP100 (Tecnología)"
   }
 ]

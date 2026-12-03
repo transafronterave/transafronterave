@@ -78,7 +78,7 @@
     "codigo": "27ec027845",
     "nombre": "Reloj Inteligente Xiaomi Redmi Watch 6 Active Negro",
     "categoria": "Tecnología",
-    "precio_usd": 87.99,
+    "precio_usd": 74.99,
     "imagen": "img/subidas/ml-27ec027845.jpg",
     "peso_kg": 0.2,
     "precio_antes_usd": 175.44
@@ -323,5 +323,95 @@
     "imagen": "img/subidas/ml-5a0e3ee27a.jpg",
     "peso_kg": 2.5,
     "precio_antes_usd": 263.12
+  },
+  {
+    "activo": true,
+    "codigo": "b92774fd33",
+    "nombre": "Freidora de Aire Oster Diamondforce 4L Manual",
+    "categoria": "Electrodomésticos",
+    "precio_usd": 134.99,
+    "imagen": "img/subidas/ml-b92774fd33.jpg",
+    "peso_kg": 4.0
+  },
+  {
+    "activo": true,
+    "codigo": "dee29700b5",
+    "nombre": "Freidora de Aire Oster Diamondforce 4L Digital",
+    "categoria": "Electrodomésticos",
+    "precio_usd": 159.99,
+    "imagen": "img/subidas/ml-dee29700b5.jpg",
+    "peso_kg": 4.5
+  },
+  {
+    "activo": true,
+    "codigo": "d4fc526f2f",
+    "nombre": "Audífonos Sony WH-CH720N Bluetooth ANC Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 159.99,
+    "imagen": "img/subidas/ml-d4fc526f2f.jpg",
+    "peso_kg": 0.25
+  },
+  {
+    "activo": true,
+    "codigo": "56b4d6375b",
+    "nombre": "Reloj Xiaomi Redmi Watch 5 Lite AMOLED Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 84.99,
+    "imagen": "img/subidas/ml-56b4d6375b.jpg",
+    "peso_kg": 0.2
+  },
+  {
+    "activo": true,
+    "codigo": "d85bf045a5",
+    "nombre": "Power Bank 1Hora 20000mAh 22.5W Original Negro",
+    "categoria": "Tecnología",
+    "precio_usd": 44.99,
+    "imagen": "img/subidas/ml-d85bf045a5.jpg",
+    "peso_kg": 0.45
+  },
+  {
+    "activo": true,
+    "codigo": "d51c3968ce",
+    "nombre": "Rotomartillo Truper ROTO-1/2N6 1/2\" 700W Industrial",
+    "categoria": "Herramientas",
+    "precio_usd": 108.99,
+    "imagen": "img/subidas/ml-d51c3968ce.jpg",
+    "peso_kg": 2.5
+  },
+  {
+    "activo": true,
+    "codigo": "a7898cbecb",
+    "nombre": "Pastillas Freno Disco Shimano BP-L05A-RF Resina",
+    "categoria": "Bicicletas",
+    "precio_usd": 38.99,
+    "imagen": "img/subidas/ml-a7898cbecb.jpg",
+    "peso_kg": 0.05
+  },
+  {
+    "activo": true,
+    "codigo": "55d54b4494",
+    "nombre": "Soldadora Inverter Lincoln Mega Force 130 120/230V",
+    "categoria": "Herramientas",
+    "precio_usd": 326.99,
+    "imagen": "img/subidas/ml-55d54b4494.jpg",
+    "peso_kg": 3.0
+  },
+  {
+    "activo": true,
+    "codigo": "3544ba7d0b",
+    "nombre": "Rotomartillo Bosch GBH 2-24 D SDS Plus 820W",
+    "categoria": "Herramientas",
+    "precio_usd": 269.99,
+    "imagen": "img/subidas/ml-3544ba7d0b.jpg",
+    "peso_kg": 2.8
+  },
+  {
+    "activo": true,
+    "codigo": "62653ab1b5",
+    "nombre": "Neumático Continental Grand Prix 5000 TL 700x25",
+    "categoria": "Bicicletas",
+    "precio_usd": 61.99,
+    "imagen": "img/subidas/ml-62653ab1b5.jpg",
+    "peso_kg": 0.3
   }
 ]
