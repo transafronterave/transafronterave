@@ -621,7 +621,8 @@
     "max_usd": 80,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-03"
   },
   {
    "orden": 43,
@@ -733,8 +734,17 @@
    "titulo": "Kit para recién nacido: lo que necesitas antes de que llegue el bebé",
    "tipo": "compra",
    "productos": {
-    "categories": [
-     "Bebés"
+    "include": [
+     "bebe",
+     "recien nacido",
+     "biberon",
+     "tetero",
+     "sonajero",
+     "gateo"
+    ],
+    "exclude": [
+     "parasol",
+     "tena"
     ],
     "max_usd": 80,
     "count": 12
@@ -768,6 +778,78 @@
     "count": 12
    },
    "orden": 51,
+   "estado": "pending"
+  },
+  {
+   "orden": 52,
+   "slug": "celulares-gama-media-de-200-a-450",
+   "titulo": "Celulares de gama media entre $200 y $450: cuál conviene",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Celulares"
+    ],
+    "min_usd": 200,
+    "max_usd": 450,
+    "count": 12,
+    "sort": "top"
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 53,
+   "slug": "cumpleanos-infantiles-fiesta-y-decoracion",
+   "titulo": "Cumpleaños infantiles: decoración y artículos de fiesta",
+   "tipo": "compra",
+   "productos": {
+    "include": [
+     "cumpleaños",
+     "fiesta",
+     "globo",
+     "piñata",
+     "vela"
+    ],
+    "max_usd": 40,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 54,
+   "slug": "oficina-en-casa-teclado-mouse-y-monitor",
+   "titulo": "Oficina en casa: teclado, mouse, monitor y más para trabajar mejor",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Computadores",
+     "Tecnología",
+     "Papelería"
+    ],
+    "include": [
+     "impresora",
+     "escritorio",
+     "teclado",
+     "mouse",
+     "monitor",
+     "silla"
+    ],
+    "max_usd": 300,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 55,
+   "slug": "dia-del-nino-2027-regalos",
+   "titulo": "Día del Niño 2027: regalos que sí van a usar",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Juguetes"
+    ],
+    "max_usd": 60,
+    "count": 12
+   },
    "estado": "pending"
   }
  ]
