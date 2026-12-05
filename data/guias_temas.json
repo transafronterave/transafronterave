@@ -630,7 +630,8 @@
    "titulo": "Pedidos de diciembre: cómo planificar tus compras para que lleguen a tiempo",
    "tipo": "confianza",
    "productos": null,
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-04"
   },
   {
    "orden": 44,
