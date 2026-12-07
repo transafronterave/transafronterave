@@ -1,35 +1,35 @@
 window.TASAS = {
- "actualizado": "2026-12-07T03:49:41-05:00",
+ "actualizado": "2026-12-07T17:41:53-05:00",
  "zona": "hora de Bogotá, UTC-5",
- "bcv_usd": 936.3518,
+ "bcv_usd": 936.9604,
  "trm": 3523.12,
- "co_p2p_buy": 3502.195,
- "co_p2p_sell": 3459.71,
- "ve_p2p_buy": 1084.45,
- "ve_p2p_sell": 1075.3,
+ "co_p2p_buy": 3477.85,
+ "co_p2p_sell": 3465.05,
+ "ve_p2p_buy": 1082.0,
+ "ve_p2p_sell": 1082.156,
  "fuentes": {
   "bcv": {
    "label": "Banco Central de Venezuela (bcv.org.ve)",
    "url": "https://www.bcv.org.ve/",
-   "fetched_at": "2026-12-07T03:49:39-05:00",
+   "fetched_at": "2026-12-07T17:41:51-05:00",
    "ok": true
   },
   "trm": {
    "label": "TRM — Superintendencia Financiera (datos.gov.co, dataset 32sa-8pi3)",
    "url": "https://www.datos.gov.co/resource/32sa-8pi3.json",
-   "fetched_at": "2026-12-07T03:49:40-05:00",
+   "fetched_at": "2026-12-07T17:41:51-05:00",
    "ok": true
   },
   "p2p_cop": {
    "label": "Binance P2P USDT/COP (mediana de los primeros anuncios)",
    "url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
-   "fetched_at": "2026-12-07T03:49:40-05:00",
+   "fetched_at": "2026-12-07T17:41:51-05:00",
    "ok": true
   },
   "p2p_ves": {
    "label": "Binance P2P USDT/VES (mediana de los primeros anuncios)",
    "url": "https://p2p.binance.com/bapi/c2c/v2/friendly/c2c/adv/search",
-   "fetched_at": "2026-12-07T03:49:40-05:00",
+   "fetched_at": "2026-12-07T17:41:52-05:00",
    "ok": true
   }
  }
