@@ -680,7 +680,8 @@
     "max_usd": 60,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-07"
   },
   {
    "orden": 47,
@@ -851,6 +852,71 @@
      "Juguetes"
     ],
     "max_usd": 60,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 56,
+   "slug": "ventiladores-y-aire-para-el-calor",
+   "titulo": "Ventiladores y aire para el calor: cuál conviene según tu casa",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Electrodomésticos",
+     "Hogar"
+    ],
+    "include": [
+     "ventilador",
+     "aire acondicionado",
+     "enfriador",
+     "climatizador"
+    ],
+    "max_usd": 250,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 57,
+   "slug": "reguladores-de-voltaje-y-protectores-para-apagones",
+   "titulo": "Reguladores de voltaje, protectores y linternas para los apagones",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Tecnología",
+     "Herramientas",
+     "Electrodomésticos",
+     "Iluminación",
+     "Hogar"
+    ],
+    "include": [
+     "regulador",
+     "protector de voltaje",
+     "ups",
+     "multitoma",
+     "linterna",
+     "lampara recargable",
+     "extension"
+    ],
+    "max_usd": 150,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 58,
+   "slug": "graduaciones-2027-regalos",
+   "titulo": "Regalos de graduación 2027 para bachilleres y universitarios",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Relojes",
+     "Belleza",
+     "Tecnología",
+     "Bolsos y accesorios"
+    ],
+    "max_usd": 80,
     "count": 12
    },
    "estado": "pending"
