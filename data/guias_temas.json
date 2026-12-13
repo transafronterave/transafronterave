@@ -733,7 +733,8 @@
     "max_usd": 60,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-12"
   },
   {
    "slug": "kit-para-recien-nacido",
@@ -919,6 +920,80 @@
      "Bolsos y accesorios"
     ],
     "max_usd": 80,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 59,
+   "slug": "dia-de-las-madres-2027-regalos",
+   "titulo": "Día de las Madres 2027: regalos para mamá traídos de Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Belleza",
+     "Hogar",
+     "Electrodomésticos",
+     "Bolsos y accesorios"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 60,
+   "slug": "freidoras-de-aire-y-ollas-electricas",
+   "titulo": "Freidoras de aire y ollas eléctricas: cuál conviene para tu casa",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Electrodomésticos"
+    ],
+    "include": [
+     "freidora",
+     "olla",
+     "arrocera",
+     "air fryer"
+    ],
+    "max_usd": 200,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 61,
+   "slug": "dia-del-padre-2027-regalos",
+   "titulo": "Día del Padre 2027: regalos para papá desde Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Herramientas",
+     "Relojes",
+     "Tecnología",
+     "Deportes"
+    ],
+    "max_usd": 100,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 62,
+   "slug": "cafeteras-y-licuadoras-para-la-cocina",
+   "titulo": "Cafeteras y licuadoras: guía para escoger la tuya",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Electrodomésticos"
+    ],
+    "include": [
+     "cafetera",
+     "licuadora",
+     "batidora",
+     "extractor"
+    ],
+    "max_usd": 200,
     "count": 12
    },
    "estado": "pending"
