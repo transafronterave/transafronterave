@@ -757,7 +757,8 @@
     "count": 12
    },
    "orden": 50,
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-13"
   },
   {
    "slug": "semana-santa-2027-playa-y-viaje",
