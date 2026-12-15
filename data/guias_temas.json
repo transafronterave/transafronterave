@@ -786,7 +786,8 @@
     "count": 12
    },
    "orden": 51,
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-14"
   },
   {
    "orden": 52,
