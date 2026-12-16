@@ -803,7 +803,8 @@
     "count": 12,
     "sort": "top"
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-15"
   },
   {
    "orden": 53,
