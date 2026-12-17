@@ -822,7 +822,7 @@
     "max_usd": 40,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published"
   },
   {
    "orden": 54,
@@ -997,6 +997,131 @@
      "extractor"
     ],
     "max_usd": 200,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 63,
+   "slug": "dia-de-la-mujer-2027-regalos",
+   "titulo": "Día de la Mujer 2027: regalos para el 8 de marzo",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Belleza",
+     "Maquillaje",
+     "Bolsos y accesorios",
+     "Cuidado personal"
+    ],
+    "max_usd": 60,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 64,
+   "slug": "baby-shower-regalos-utiles",
+   "titulo": "Baby shower: regalos útiles que de verdad se usan",
+   "tipo": "compra",
+   "productos": {
+    "include": [
+     "bebe",
+     "pañal",
+     "tetero",
+     "biberon",
+     "cobija",
+     "baby"
+    ],
+    "max_usd": 60,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 65,
+   "slug": "loncheras-y-termos-para-el-colegio",
+   "titulo": "Loncheras, termos y botellas para el colegio",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Cocina",
+     "Hogar",
+     "Papelería",
+     "Deportes"
+    ],
+    "include": [
+     "lonchera",
+     "termo",
+     "botella",
+     "cantimplora",
+     "portacomida",
+     "recipiente"
+    ],
+    "exclude": [
+     "mancuerna",
+     "reloj",
+     "termoencogido"
+    ],
+    "max_usd": 40,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 66,
+   "slug": "vacaciones-escolares-2027-entretenimiento-para-ninos",
+   "titulo": "Vacaciones escolares 2027: juegos y entretenimiento para niños",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Juguetes",
+     "Videojuegos",
+     "Papelería",
+     "Bicicletas"
+    ],
+    "max_usd": 60,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 67,
+   "slug": "quinceaneras-regalos-y-accesorios",
+   "titulo": "Quince años: regalos y accesorios para la quinceañera",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Maquillaje",
+     "Bolsos y accesorios",
+     "Belleza",
+     "Relojes"
+    ],
+    "include": [
+     "set",
+     "reloj",
+     "collar",
+     "bolso",
+     "perfume",
+     "paleta",
+     "labial",
+     "arete"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 68,
+   "slug": "botiquin-de-venta-libre-para-la-casa",
+   "titulo": "Botiquín para la casa: productos de venta libre que conviene tener",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Vitaminas y venta libre",
+     "Cuidado personal"
+    ],
+    "max_usd": 30,
     "count": 12
    },
    "estado": "pending"
