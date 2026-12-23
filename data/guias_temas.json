@@ -947,7 +947,8 @@
     "max_usd": 80,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-22"
   },
   {
    "orden": 60,
@@ -1127,6 +1128,114 @@
      "Cuidado personal"
     ],
     "max_usd": 30,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 69,
+   "slug": "maletas-y-equipaje-para-viajar",
+   "titulo": "Maletas, morrales y accesorios de equipaje para viajar desde Venezuela",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Bolsos y accesorios",
+     "Camping"
+    ],
+    "include": [
+     "maleta",
+     "morral",
+     "bolso",
+     "viaje",
+     "equipaje",
+     "neceser",
+     "organizador"
+    ],
+    "max_usd": 120,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 70,
+   "slug": "gimnasio-en-casa-pesas-y-accesorios-fitness",
+   "titulo": "Gimnasio en casa: pesas, colchonetas y accesorios fitness desde Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Deportes",
+     "Ropa deportiva",
+     "Calzado deportivo"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 71,
+   "slug": "iluminacion-y-lamparas-para-el-hogar",
+   "titulo": "Iluminación para la casa: lámparas, bombillos LED y luces recargables",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Iluminación",
+     "Hogar",
+     "Herramientas"
+    ],
+    "max_usd": 60,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 72,
+   "slug": "black-friday-2027-como-aprovechar-ofertas-colombia",
+   "titulo": "Black Friday 2027 en Venezuela: cómo aprovechar ofertas de Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Tecnología",
+     "Electrodomésticos",
+     "Belleza",
+     "Hogar"
+    ],
+    "max_usd": 150,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 73,
+   "slug": "regalos-de-navidad-2027-guia-completa",
+   "titulo": "Regalos de Navidad 2027: guía para pedir desde Colombia con tiempo",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Juguetes",
+     "Tecnología",
+     "Belleza",
+     "Hogar",
+     "Relojes"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 74,
+   "slug": "regalos-de-aniversario-y-cumpleanos-para-pareja",
+   "titulo": "Regalos de aniversario y cumpleaños para tu pareja traídos de Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Relojes",
+     "Belleza",
+     "Bolsos y accesorios",
+     "Tecnología"
+    ],
+    "max_usd": 100,
     "count": 12
    },
    "estado": "pending"
