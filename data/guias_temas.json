@@ -1007,7 +1007,8 @@
     "max_usd": 200,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-25"
   },
   {
    "orden": 63,
