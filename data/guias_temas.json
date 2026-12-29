@@ -1076,7 +1076,8 @@
     "max_usd": 40,
     "count": 12
    },
-   "estado": "pending"
+   "estado": "published",
+   "publicado": "2026-12-28"
   },
   {
    "orden": 66,
@@ -1241,6 +1242,79 @@
      "Tecnología"
     ],
     "max_usd": 100,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 75,
+   "slug": "dia-del-maestro-2027-regalos",
+   "titulo": "Día del Maestro 2027: regalos útiles para profesores",
+   "tipo": "compra",
+   "productos": {
+    "include": [
+     "taza",
+     "termo",
+     "agenda",
+     "cuaderno",
+     "bolígrafo",
+     "lapicero",
+     "organizador"
+    ],
+    "max_usd": 30,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 76,
+   "slug": "regalos-para-abuelos-y-adultos-mayores",
+   "titulo": "Regalos para abuelos: ideas prácticas y cómodas desde Colombia",
+   "tipo": "compra",
+   "productos": {
+    "categories": [
+     "Hogar",
+     "Salud",
+     "Cuidado Personal",
+     "Electrodomésticos"
+    ],
+    "max_usd": 80,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 77,
+   "slug": "accesorios-para-mascotas-perros-y-gatos",
+   "titulo": "Accesorios para perros y gatos: camas, platos y juguetes desde Colombia",
+   "tipo": "compra",
+   "productos": {
+    "include": [
+     "mascota",
+     "perro",
+     "gato",
+     "pet"
+    ],
+    "max_usd": 50,
+    "count": 12
+   },
+   "estado": "pending"
+  },
+  {
+   "orden": 78,
+   "slug": "limpieza-del-hogar-utensilios-y-organizacion",
+   "titulo": "Limpieza de la casa: utensilios y accesorios que facilitan el día a día",
+   "tipo": "compra",
+   "productos": {
+    "include": [
+     "trapeador",
+     "escoba",
+     "limpieza",
+     "cepillo",
+     "balde",
+     "aspiradora"
+    ],
+    "max_usd": 60,
     "count": 12
    },
    "estado": "pending"
